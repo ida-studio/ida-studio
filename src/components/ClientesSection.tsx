@@ -8,6 +8,9 @@ const CLIENT_CODES: Record<string, string> = {
   // 🔹 Carpeta Villa Angelina
   "LGBM.VA": "https://drive.google.com/drive/folders/1_DQhU72Gtqi4_UNaY-NOi52CGVjYRNJz?usp=sharing",
 
+  // 🔹 Carpeta Elite
+  "DRANAZ": "https://drive.google.com/open?id=174be8g6aPnd09BuAsdNnGCnuVS-mJem4&usp=drive_fs",
+
   // 🔹 Carpeta CASALAM
   "LAM.AL": "https://drive.google.com/drive/folders/1V2xTIBqmOSPRJdIXPXKbExtyi3gfcALk?usp=share_link",
   "LAM.CL": "https://drive.google.com/drive/folders/1V2xTIBqmOSPRJdIXPXKbExtyi3gfcALk?usp=share_link",
